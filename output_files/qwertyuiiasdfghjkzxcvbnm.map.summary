@@ -1,0 +1,14 @@
+Analysis & Synthesis Status : Successful - Mon Apr 27 14:22:16 2026
+Quartus Prime Version : 21.1.1 Build 850 06/23/2022 SJ Lite Edition
+Revision Name : qwertyuiiasdfghjkzxcvbnm
+Top-level Entity Name : sc_top
+Family : Cyclone IV E
+Total logic elements : 16,222
+    Total combinational functions : 7,058
+    Dedicated logic registers : 9,275
+Total registers : 9275
+Total pins : 82
+Total virtual pins : 0
+Total memory bits : 0
+Embedded Multiplier 9-bit elements : 0
+Total PLLs : 1

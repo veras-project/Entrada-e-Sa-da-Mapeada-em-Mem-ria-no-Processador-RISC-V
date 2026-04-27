@@ -1,0 +1,334 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/WINDOWS/system32
+vpll_10mhz
+Z0 !s110 1777295248
+!i10b 1
+!s100 VdaY7@nX3527oNRIT22N70
+Z1 !s11b Dg1SIo80bB@j0V0VzS_@n1
+I<JIU1z88YbOA3Nnhh3X;53
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+Z3 dC:/Users/gav2/Documents/rv_sc_cpu_mmio
+Z4 w1777293822
+8C:/Users/gav2/Documents/rv_sc_cpu_mmio/pll_10mhz.v
+FC:/Users/gav2/Documents/rv_sc_cpu_mmio/pll_10mhz.v
+!i122 0
+L0 14 104
+Z5 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z6 !s108 1777295248.000000
+!s107 C:/Users/gav2/Documents/rv_sc_cpu_mmio/pll_10mhz.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/gav2/Documents/rv_sc_cpu_mmio/pll_10mhz.v|
+!i113 1
+o-work work
+Z7 tCvgOpt 0
+vsc_alu
+Z8 DXx6 sv_std 3 std 0 22 VYECXdT12H8WgbUP_5Y6:3
+R0
+!i10b 1
+!s100 Uk803E`ZU>AHHI7@Eeg>51
+R1
+IZ7nkk50QM]B1Q4EQ^0<mM3
+R2
+S1
+R3
+R4
+8C:/Users/gav2/Documents/rv_sc_cpu_mmio/sc_alu.sv
+FC:/Users/gav2/Documents/rv_sc_cpu_mmio/sc_alu.sv
+!i122 1
+L0 18 26
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/Users/gav2/Documents/rv_sc_cpu_mmio/sc_alu.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/gav2/Documents/rv_sc_cpu_mmio/sc_alu.sv|
+!i113 1
+Z9 o-work work -sv
+R7
+vsc_alu_ctrl
+R8
+Z10 !s110 1777295249
+!i10b 1
+!s100 PaQWR?iz`JU_K]CU7cGGF1
+R1
+IGg6RM>7d1G=72N:mEiCCV2
+R2
+S1
+R3
+R4
+8C:/Users/gav2/Documents/rv_sc_cpu_mmio/sc_alu_ctrl.sv
+FC:/Users/gav2/Documents/rv_sc_cpu_mmio/sc_alu_ctrl.sv
+!i122 2
+L0 32 29
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/Users/gav2/Documents/rv_sc_cpu_mmio/sc_alu_ctrl.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/gav2/Documents/rv_sc_cpu_mmio/sc_alu_ctrl.sv|
+!i113 1
+R9
+R7
+vsc_control
+R8
+R10
+!i10b 1
+!s100 NII<gSj3MN5W`mZY>`Ic01
+R1
+I7<h^WWH3R^`g4ghJV3nzH2
+R2
+S1
+R3
+R4
+8C:/Users/gav2/Documents/rv_sc_cpu_mmio/sc_control.sv
+FC:/Users/gav2/Documents/rv_sc_cpu_mmio/sc_control.sv
+!i122 3
+L0 34 73
+R5
+r1
+!s85 0
+31
+Z11 !s108 1777295249.000000
+!s107 C:/Users/gav2/Documents/rv_sc_cpu_mmio/sc_control.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/gav2/Documents/rv_sc_cpu_mmio/sc_control.sv|
+!i113 1
+R9
+R7
+vsc_cpu
+R8
+R10
+!i10b 1
+!s100 N9f54z=a?Ak^FaPneINBe2
+R1
+IVUdd65h:mUcO=ROi^=gc62
+R2
+S1
+R3
+R4
+8C:/Users/gav2/Documents/rv_sc_cpu_mmio/sc_cpu.sv
+FC:/Users/gav2/Documents/rv_sc_cpu_mmio/sc_cpu.sv
+!i122 4
+L0 17 62
+R5
+r1
+!s85 0
+31
+R11
+!s107 C:/Users/gav2/Documents/rv_sc_cpu_mmio/sc_cpu.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/gav2/Documents/rv_sc_cpu_mmio/sc_cpu.sv|
+!i113 1
+R9
+R7
+vsc_cpu_tb
+R8
+R10
+!i10b 1
+!s100 `NE87KNUoEc4?mojAKoJJ2
+R1
+IE<=:oi_93:XWV3m:X[:Sb0
+R2
+S1
+R3
+R4
+8C:/Users/gav2/Documents/rv_sc_cpu_mmio/sc_cpu_tb.sv
+FC:/Users/gav2/Documents/rv_sc_cpu_mmio/sc_cpu_tb.sv
+!i122 5
+L0 40 248
+R5
+r1
+!s85 0
+31
+R11
+!s107 C:/Users/gav2/Documents/rv_sc_cpu_mmio/sc_cpu_tb.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/gav2/Documents/rv_sc_cpu_mmio/sc_cpu_tb.sv|
+!i113 1
+R9
+R7
+vsc_datapath
+R8
+R10
+!i10b 1
+!s100 J9:bFNROl5T>VZ@Hb<E=Z1
+R1
+I]Ak_h1cjW75l>eA;EQcS?2
+R2
+S1
+R3
+R4
+8C:/Users/gav2/Documents/rv_sc_cpu_mmio/sc_datapath.sv
+FC:/Users/gav2/Documents/rv_sc_cpu_mmio/sc_datapath.sv
+!i122 6
+L0 37 192
+R5
+r1
+!s85 0
+31
+R11
+!s107 C:/Users/gav2/Documents/rv_sc_cpu_mmio/sc_datapath.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/gav2/Documents/rv_sc_cpu_mmio/sc_datapath.sv|
+!i113 1
+R9
+R7
+vsc_dmem
+R8
+R10
+!i10b 1
+!s100 XDl6>RS^Q>L::YmmkZZbH0
+R1
+Ijn>Va6[gTfV7VEaY19Y=P0
+R2
+S1
+R3
+R4
+8C:/Users/gav2/Documents/rv_sc_cpu_mmio/sc_dmem.sv
+FC:/Users/gav2/Documents/rv_sc_cpu_mmio/sc_dmem.sv
+!i122 7
+L0 25 27
+R5
+r1
+!s85 0
+31
+R11
+!s107 C:/Users/gav2/Documents/rv_sc_cpu_mmio/sc_dmem.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/gav2/Documents/rv_sc_cpu_mmio/sc_dmem.sv|
+!i113 1
+R9
+R7
+vsc_imem
+R8
+R10
+!i10b 1
+!s100 cf6NmkBC3Pfcd<9h4QKlT0
+R1
+IfJBIZjOD[W?5Ycie6XfJJ2
+R2
+S1
+R3
+R4
+8C:/Users/gav2/Documents/rv_sc_cpu_mmio/sc_imem.sv
+FC:/Users/gav2/Documents/rv_sc_cpu_mmio/sc_imem.sv
+!i122 8
+L0 28 21
+R5
+r1
+!s85 0
+31
+R11
+!s107 C:/Users/gav2/Documents/rv_sc_cpu_mmio/sc_imem.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/gav2/Documents/rv_sc_cpu_mmio/sc_imem.sv|
+!i113 1
+R9
+R7
+vsc_mmio
+R8
+R10
+!i10b 1
+!s100 99V_Woi?bcSE3@`DjT=840
+R1
+ITaKlanDDaKz66l:BVZe>L1
+R2
+S1
+R3
+R4
+8C:/Users/gav2/Documents/rv_sc_cpu_mmio/sc_mmio.sv
+FC:/Users/gav2/Documents/rv_sc_cpu_mmio/sc_mmio.sv
+!i122 9
+L0 20 49
+R5
+r1
+!s85 0
+31
+R11
+!s107 C:/Users/gav2/Documents/rv_sc_cpu_mmio/sc_mmio.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/gav2/Documents/rv_sc_cpu_mmio/sc_mmio.sv|
+!i113 1
+R9
+R7
+vsc_regfile
+R8
+Z12 !s110 1777295250
+!i10b 1
+!s100 J>:ci;E4b27QelOzBK8P^3
+R1
+IWoXLJ0_e1naOKOeZkCU:C0
+R2
+S1
+R3
+R4
+8C:/Users/gav2/Documents/rv_sc_cpu_mmio/sc_regfile.sv
+FC:/Users/gav2/Documents/rv_sc_cpu_mmio/sc_regfile.sv
+!i122 10
+L0 15 41
+R5
+r1
+!s85 0
+31
+R11
+!s107 C:/Users/gav2/Documents/rv_sc_cpu_mmio/sc_regfile.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/gav2/Documents/rv_sc_cpu_mmio/sc_regfile.sv|
+!i113 1
+R9
+R7
+vsc_sign_ext
+R8
+R12
+!i10b 1
+!s100 QCJ@z=8;ZkeI2^SCzSbA_1
+R1
+I^CPWzb]meJjMG]P89?8XD3
+R2
+S1
+R3
+R4
+8C:/Users/gav2/Documents/rv_sc_cpu_mmio/sc_sign_ext.sv
+FC:/Users/gav2/Documents/rv_sc_cpu_mmio/sc_sign_ext.sv
+!i122 11
+L0 30 27
+R5
+r1
+!s85 0
+31
+Z13 !s108 1777295250.000000
+!s107 C:/Users/gav2/Documents/rv_sc_cpu_mmio/sc_sign_ext.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/gav2/Documents/rv_sc_cpu_mmio/sc_sign_ext.sv|
+!i113 1
+R9
+R7
+vsc_top
+R8
+R12
+!i10b 1
+!s100 >`eP8;9@Al?Wo[Y=]_AYQ0
+R1
+I8l7CH7QBl4<OZIzRfD>UL3
+R2
+S1
+R3
+R4
+8C:/Users/gav2/Documents/rv_sc_cpu_mmio/sc_top.sv
+FC:/Users/gav2/Documents/rv_sc_cpu_mmio/sc_top.sv
+!i122 12
+L0 38 55
+R5
+r1
+!s85 0
+31
+R13
+!s107 C:/Users/gav2/Documents/rv_sc_cpu_mmio/sc_top.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/gav2/Documents/rv_sc_cpu_mmio/sc_top.sv|
+!i113 1
+R9
+R7

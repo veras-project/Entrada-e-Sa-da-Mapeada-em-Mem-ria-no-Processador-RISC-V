@@ -1,0 +1,33 @@
+vsim -gui work.sc_cpu_tb
+# vsim -gui work.sc_cpu_tb 
+# Start time: 10:13:54 on Apr 27,2026
+# Loading sv_std.std
+# Loading work.sc_cpu_tb
+# Loading work.sc_cpu
+# Loading work.sc_control
+# Loading work.sc_datapath
+# Loading work.sc_imem
+# Loading work.sc_regfile
+# Loading work.sc_sign_ext
+# Loading work.sc_alu_ctrl
+# Loading work.sc_alu
+# Loading work.sc_dmem
+# Loading work.sc_mmio
+run -all
+# [cycle   1] REG  x1  <= 00000400
+# [cycle   2] REG  x2  <= 0003ffff
+# [cycle   3] REG  x3  <= 000001ff
+# [cycle   4] MMIO LEDR  <= 3ffff
+# [cycle   5] MMIO LEDG  <= 1ff
+# [cycle   6] REG  x4  <= 00015555
+# [cycle   7] REG  x5  <= 0000000a
+# [cycle   8] DMEM [word 03] <= 00015555
+# [cycle   9] DMEM [word 04] <= 0000000a
+# 
+# === PASS: all 35 lines match ===
+# ** Note: $finish    : C:/Users/gav2/Documents/rv_sc_cpu_mmio/sc_cpu_tb.sv(204)
+#    Time: 290 ns  Iteration: 1  Instance: /sc_cpu_tb
+# 1
+# Break in Module sc_cpu_tb at C:/Users/gav2/Documents/rv_sc_cpu_mmio/sc_cpu_tb.sv line 204
+# End time: 10:26:00 on Apr 27,2026, Elapsed time: 0:12:06
+# Errors: 0, Warnings: 1
